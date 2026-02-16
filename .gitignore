@@ -1,0 +1,9 @@
+# Flox environment internals
+.flox/
+
+# Runtime artifacts
+TODO.md
+*.log
+
+# OS
+.DS_Store

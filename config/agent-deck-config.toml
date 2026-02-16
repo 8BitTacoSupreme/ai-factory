@@ -1,0 +1,8 @@
+default_tool = "claude"
+
+[claude]
+dangerous_mode = true
+
+[worktree]
+default_location = "sibling"
+template = "{repo-root}/../{repo-name}-{branch}"
